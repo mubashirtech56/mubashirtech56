@@ -46,14 +46,14 @@ Building modern web applications, learning new technologies, and contributing to
 <p align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,html,css,python,git,github,vscode,linux" />
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wireshark/wireshark-original.svg" width="48" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cisco/cisco-original.svg" width="48" />
-</p>
 <img src="https://img.shields.io/badge/Assembly-8086%20%7C%20NASM-orange?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
 <img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
 <img src="https://img.shields.io/badge/Algorithms-DSA-blueviolet?style=for-the-badge" />
 </p>
+
+
+
 ---
 
 
