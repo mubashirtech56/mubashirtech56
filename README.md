@@ -44,6 +44,9 @@ Building modern web applications, learning new technologies, and contributing to
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=c,cpp,html,css,python,git,github,vscode,linux" />
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wireshark/wireshark-original.svg" width="48" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cisco/cisco-original.svg" width="48" />
 </p>
 
 ---
