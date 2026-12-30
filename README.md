@@ -35,7 +35,7 @@ Building modern web applications, learning new technologies, and contributing to
 - 🐍 Learning Python alongside Web Development
 - 🌱 Currently learning JavaScript (ES6+)
 - 🤝 Open to Open Source Collaboration
-- 💬 Ask me about **C, C++, HTML, CSS & Python**
+- 💬 Ask me about **C, C++, HTML, CSS , Python, Assembly, Algorithms && Computer Network**
 - 📫 Reach me at **mbrgamers900ss@gmail.com**
 
 ---
